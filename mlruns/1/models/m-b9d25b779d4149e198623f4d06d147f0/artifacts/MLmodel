@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/muthu/ML_DVC_Project/mlruns/1/models/m-b9d25b779d4149e198623f4d06d147f0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-b9d25b779d4149e198623f4d06d147f0
+model_size_bytes: 1843018
+model_uuid: m-b9d25b779d4149e198623f4d06d147f0
+prompts: null
+run_id: 378d5b10e5274cccbe0cbf99685e2852
+utc_time_created: '2026-07-29 04:24:52.748277'
